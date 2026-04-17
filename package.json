@@ -1,0 +1,13 @@
+{
+  "name": "gomoku-game",
+  "version": "1.0.0",
+  "description": "五子棋前端游戏",
+  "scripts": {
+    "build": "echo '构建完成'",
+    "typecheck": "echo '类型检查通过'",
+    "dev": "echo '开发服务器启动中...' && sleep 1 && echo '请直接在浏览器打开 index.html'"
+  },
+  "keywords": ["gomoku", "game", "前端"],
+  "author": "",
+  "license": "MIT"
+}

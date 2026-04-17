@@ -1,0 +1,121 @@
+/* 全局样式初始化 */
+/* 设置页面基本样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 页面布局 */
+body {
+    font-family: "Microsoft YaHei", Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 游戏主容器样式 */
+#game-container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* 标题样式 */
+h1 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+/* 分数面板样式 */
+#score-panel {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+#score-panel span {
+    padding: 8px 15px;
+    background: #f5f5f5;
+    border-radius: 8px;
+}
+
+/* 当前回合高亮显示 */
+#current-turn {
+    background: #ffd700 !important;
+    font-weight: bold;
+}
+
+/* 棋盘容器样式 */
+#board-container {
+    display: inline-block;
+    padding: 10px;
+    background: #deb534;
+    border-radius: 5px;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 棋盘画布样式 */
+#board {
+    display: block;
+    cursor: pointer;
+    background: #f5d59a;
+}
+
+/* 控制按钮区样式 */
+#control-panel {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+button {
+    padding: 10px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#restart-btn {
+    background: #4CAF50;
+    color: white;
+}
+
+#restart-btn:hover {
+    background: #45a049;
+}
+
+#undo-btn {
+    background: #2196F3;
+    color: white;
+}
+
+#undo-btn:hover {
+    background: #1976D2;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* 游戏信息区样式 */
+#info-panel {
+    margin-top: 15px;
+    min-height: 24px;
+}
+
+#game-status {
+    color: #e91e63;
+    font-size: 18px;
+    font-weight: bold;
+}
