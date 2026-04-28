@@ -154,23 +154,16 @@ function handleClick(event) {
     const x = event.clientX - rect.left;
     const y = event.clientY - rect.top;
 
-    console.log('点击位置:', x, y);
-    console.log('Canvas尺寸:', rect.width, rect.height);
-
     const col = Math.round((x - CELL_SIZE / 2) / CELL_SIZE);
     const row = Math.round((y - CELL_SIZE / 2) / CELL_SIZE);
 
-    console.log('计算出的行列:', row, col);
-
     // 检查是否在有效范围内
     if (row < 0 || row >= BOARD_SIZE || col < 0 || col >= BOARD_SIZE) {
-        console.log('超出范围');
         return;
     }
 
     // 检查是否已有棋子
     if (board[row][col] !== null) {
-        console.log('该位置已有棋子');
         return;
     }
 
@@ -338,8 +331,7 @@ function undoMove() {
         drawPiece(row, col, board[row][col]);
     });
 
-    // 切换回上一个玩家
-    switchPlayer();
+    // 悔棋后保持当前玩家不变，让刚才落子的一方继续下棋
     updateUI();
 }
 
